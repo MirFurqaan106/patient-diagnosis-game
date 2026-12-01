@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnose the Patient — Scenario Learning Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Diagnose the Patient</h1>
+    <p class="subtitle">A scenario-based learning game. You are the doctor — ask questions, order tests, and make the call.</p>
+  </header>
+
+  <section class="card">
+    <div class="status">
+      <p>Clues found: <span id="clueCount">0</span> / 2</p>
+      <button id="restartBtn">Restart</button>
+    </div>
+
+    <!-- The story text for the current scene goes here -->
+    <p id="sceneText"></p>
+
+    <!-- The choice buttons for the current scene go here -->
+    <div id="options"></div>
+
+    <!-- The final result (shown at the end) goes here -->
+    <p id="result"></p>
+  </section>
+
+  <footer>
+    <p>An educational game, not medical advice. Built with plain HTML, CSS and JavaScript — open <code>index.html</code> in a browser to play.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

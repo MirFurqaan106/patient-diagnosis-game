@@ -1,0 +1,109 @@
+/* Simple, clean styling — nothing fancy, easy to read and change. */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  color: #0b8043;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 17px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+code {
+  background: #eef2f7;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+#sceneText {
+  font-size: 18px;
+  min-height: 60px;
+}
+
+button {
+  background: #0b8043;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #076b36;
+}
+
+#restartBtn {
+  background: #5f6368;
+  padding: 8px 14px;
+}
+
+#options button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #e6f4ea;
+  color: #222;
+  margin: 8px 0;
+}
+
+#options button:hover {
+  background: #c8e6c9;
+}
+
+#options button.correct {
+  background: #34a853;
+  color: #fff;
+}
+
+#options button.wrong {
+  background: #ea4335;
+  color: #fff;
+}
+
+#result {
+  font-weight: bold;
+  min-height: 20px;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-top: 24px;
+}
